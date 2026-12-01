@@ -1,6 +1,6 @@
 {
   "sequenceByKey": {
-    "2026-b": 2
+    "2026-b": 3
   },
   "currentRelease": "r2026-11-28",
   "retained": [
@@ -12,7 +12,7 @@
   "lastManifest": {
     "schemaVersion": 1,
     "signingKeyId": "2026-b",
-    "manifest": "eyJpc3N1ZWRBdCI6IjIwMjYtMTEtMjlUMTI6MTM6NDBaIiwicmVsZWFzZUlkIjoicjIwMjYtMTEtMjgiLCJyZWxlYXNlTWFuaWZlc3QiOnsicGF0aCI6InJlbGVhc2VzL3IyMDI2LTExLTI4L3JlbGVhc2UtbWFuaWZlc3QuanNvbiIsInNoYTI1NiI6ImI3YWNjY2ZiOGEwMzdkMjQzZTY1NzMwODFiZDM4NThiNGM4MWE4MTg3YTBkOWU1NjA3ZjVjYWYyODcxMjNlYjYifSwic2NoZW1hVmVyc2lvbiI6MSwic2VxdWVuY2UiOjIsInNpZ25pbmdLZXlJZCI6IjIwMjYtYiIsInN1cGVyc2VkZXNLZXlJZCI6bnVsbCwidmFsaWRVbnRpbCI6IjIwMjctMDEtMTNUMTI6MTM6NDBaIn0=",
-    "signature": "v5Pp56qwzt0tiSQQS3oPs4LkkubOPYw79Uog9mCtHU4qt+NK4pYHYiCZd5Zw6koyiPFHm0M4rqiaODrVDA8YBQ=="
+    "manifest": "eyJpc3N1ZWRBdCI6IjIwMjYtMTItMDFUMjE6MzY6MTRaIiwicmVsZWFzZUlkIjoicjIwMjYtMTEtMjgiLCJyZWxlYXNlTWFuaWZlc3QiOnsicGF0aCI6InJlbGVhc2VzL3IyMDI2LTExLTI4L3JlbGVhc2UtbWFuaWZlc3QuanNvbiIsInNoYTI1NiI6ImI3YWNjY2ZiOGEwMzdkMjQzZTY1NzMwODFiZDM4NThiNGM4MWE4MTg3YTBkOWU1NjA3ZjVjYWYyODcxMjNlYjYifSwic2NoZW1hVmVyc2lvbiI6MSwic2VxdWVuY2UiOjMsInNpZ25pbmdLZXlJZCI6IjIwMjYtYiIsInN1cGVyc2VkZXNLZXlJZCI6bnVsbCwidmFsaWRVbnRpbCI6IjIwMjctMDEtMTVUMjE6MzY6MTRaIn0=",
+    "signature": "y1phhlBO+l3EEj1c4c3RMLvvDhv/uPAmDVoF92uDSAVFLd0oSNEzs2UzzSm9Xg71IkMiG6YsLpNd/6PkeZ7rBw=="
   }
 }
